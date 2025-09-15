@@ -1,0 +1,6 @@
+projectKey=voice-clean-proj
+serverUrl=http://localhost:9000
+serverVersion=25.9.0.112764
+dashboardUrl=http://localhost:9000/dashboard?id=voice-clean-proj
+ceTaskId=ab1a2302-5f2d-4121-87b3-f5992f2bc92c
+ceTaskUrl=http://localhost:9000/api/ce/task?id=ab1a2302-5f2d-4121-87b3-f5992f2bc92c

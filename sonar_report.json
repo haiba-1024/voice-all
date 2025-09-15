@@ -1,0 +1,34 @@
+{
+  "component": {
+    "key": "voice-python-proj",
+    "name": "voice-all",
+    "qualifier": "TRK",
+    "measures": [
+      {
+        "metric": "coverage",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "bugs",
+        "value": "26",
+        "bestValue": false
+      },
+      {
+        "metric": "code_smells",
+        "value": "1409",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "53.4",
+        "bestValue": false
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "0",
+        "bestValue": true
+      }
+    ]
+  }
+}
